@@ -2,7 +2,7 @@
 
 🐍 Desenvolvedora Python apaixonada por automação e dados.
 
-Há mais de 3 anos venho criando soluções para eliminar tarefas repetitivas, automatizar processos e transformar informações espalhadas pela internet em dados úteis para tomada de decisão.
+Há mais de 4 anos venho criando soluções para eliminar tarefas repetitivas, automatizar processos e transformar informações espalhadas pela internet em dados úteis para tomada de decisão.
 
 Gosto de resolver problemas com código e acredito que muitas horas de trabalho manual podem ser economizadas com uma boa automação.
 
